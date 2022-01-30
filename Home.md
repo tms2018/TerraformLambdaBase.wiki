@@ -1,1 +1,1 @@
-Welcome to the TerraformLambdaBase wiki!
+Welcome to the wiki!
